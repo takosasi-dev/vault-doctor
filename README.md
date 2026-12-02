@@ -1,5 +1,7 @@
 # Vault Doctor
 
+![Vault Doctor header: a chain broken in the middle and a stethoscope](docs/hero.png)
+
 Find broken links, orphan notes, and files that break your own folder naming and placement rules. Read-only.
 
 Vault Doctor shows a health panel in the right sidebar. It never changes your notes: you can open an item or ignore it, and that is all. The only file it writes is its own settings file. It makes no network requests and works on desktop and mobile.
